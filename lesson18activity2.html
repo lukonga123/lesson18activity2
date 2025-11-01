@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html></html>
+<head>
+    <title>Calculate</title>
+</head>
+<body>
+    <button onclick="addition(5, 10)">Add</button>
+    <button onclick="subtraction(5, 10)">subtract</button>
+    <button onclick="multiplication(5, 10)">multiply</button>
+    <button onclick="division(5, 10)">divide</button>
+    <h1 id="result"></h1>
+    <script>
+        function addition(a, b) {
+            var c = a + b
+            document.getElementById("result").innerHTML = "The addition result is :" + c
+        }
+        function subtraction(a, b) {
+            var c = a - b
+            document.getElementById("result").innerHTML = "The subtraction result is :" + c
+        
+        }
+          function multiplication(a, b) {
+                var c = a * b
+                document.getElementById("result").innerHTML = "The multiplication result is :" + c
+          }
+          function division(a, b) {
+                var c = a / b
+                document.getElementById("result").innerHTML = "The division result is :" + c
+            }
+    </script>
+</body>
+
+.
